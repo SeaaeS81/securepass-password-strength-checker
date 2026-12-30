@@ -264,7 +264,7 @@ const setCheckState = (node, isPass) => {
 
 const saveToHistory = (password, score) => {
     if (!password) return;
-    const safePassword = `${password.slice(0, 2)}${"*".repeat(Math.max(0, password.length - 4))}${password.slice(-2)}`;
+    const safePassword = "*".repeat(password.length);
     const item = `${safePassword} - ${score}/100`;
     const existing = JSON.parse(localStorage.getItem(historyKey) || "[]");
     const next = [item, ...existing.filter((x) => x !== item)].slice(0, 5);
@@ -311,7 +311,10 @@ const generatePassword = () => {
     const chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789!@#$%^&*()_+-=[]{}";
     let generated = "";
     for (let i = 0; i < 16; i += 1) {
-        generated += chars[Math.floor(Math.random() * chars.length)];
+        let random;
+        const limit = 256 - (256 % chars.length);
+        do { random = crypto.getRandomValues(new Uint8Array(1))[0]; } while (random >= limit);
+        generated += chars[random % chars.length];
     }
     inputTest.value = generated;
     const result = evaluatePassword(generated);
