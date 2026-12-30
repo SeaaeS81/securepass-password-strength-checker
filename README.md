@@ -1,51 +1,27 @@
-# Password Lab Pro
+# SecurePass – Password Strength Checker
 
-Modern password strength analyzer built with vanilla HTML, CSS, and JavaScript.
-
-## Why this project stands out
-
-- Product-focused UX + security logic (balanced portfolio direction)
-- Multilingual UI: English, German, Ukrainian
-- Security-oriented logic: entropy estimate + crack-time simulation
-- Utility features: password generator, copy action, show/hide toggle
-- Local persistence: recent checks history saved in browser storage
-- Portfolio-ready UI: animated wow-style glass dashboard + responsive layout
-
-## Features
-
-- 0-100 score
-- 5-segment visual meter
-- Entropy (bits) and crack time estimate
-- Common password warning
-- Live policy checklist
-- "Why weak" insights with actionable suggestions
-- Generate strong password
-- Save and clear recent checks
-
-## Tech stack
-
-- HTML5
-- CSS3
-- Vanilla JavaScript (ES6+)
-
-## Run locally
-
-1. Clone the repo
-2. Open `lst.html` in your browser
+A browser-based password strength analyzer built with HTML, CSS and JavaScript. The interface supports English, German and Ukrainian.
 
 ## Screenshot
 
-Add your screenshot to `assets/screenshot.png` and keep this section:
+![SecurePass interface – password strength meter, policy checks and recommendations](assets/screenshot.png)
 
-![Password Lab Pro Screenshot](assets/screenshot.png)
+## Features
 
-## Suggested GitHub description
+- Password strength score (0–100), visual meter, entropy and estimated crack time.
+- Common-password warnings and live policy checks.
+- Password generator, copy button, visibility toggle and explanations.
+- Recent-check history stored locally with a clear-history option.
+- Responsive layout and multilingual interface.
 
-`Password Lab Pro — multilingual password strength analyzer with 0-100 score, entropy, crack-time estimate, weak-password insights, and generator (Vanilla JS).`
+## Run locally
 
-## Roadmap (mini-product direction)
+Clone or download the repository and open `lst.html` in a browser. No backend or package installation is required.
 
-- Add breach-check API integration (demo mode toggle)
-- Add custom policy builder (enterprise-friendly)
-- Add export/share report for security awareness demos
+## Tech stack
 
+HTML5, CSS3, vanilla JavaScript (ES6+).
+
+## Scope
+
+This is a learning project; strength estimates are heuristic, not a guarantee of security. Use only example passwords when testing. Planned features: breach-check demo, configurable policies and report export.
